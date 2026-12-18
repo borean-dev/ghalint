@@ -1,0 +1,17 @@
+name: GHALint Actions Supply-Chain Gate
+description: "Block risky GitHub Actions workflows, script injection, mutable tags, and token abuse in CI."
+branding: { icon: lock, color: red }
+inputs:
+  files:
+    description: One workflow file or glob per line
+    default: .github/workflows/*.{yml,yaml}
+  fail-on:
+    description: Lowest severity that fails the check
+    default: high
+  host:
+    description: Optional hosted governance origin for Pro or Team
+  api-key:
+    description: Optional workspace API key for hosted governance
+runs:
+  using: node24
+  main: src/action.js

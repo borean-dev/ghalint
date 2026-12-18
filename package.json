@@ -1,0 +1,18 @@
+{
+  "name": "ghalint",
+  "version": "1.0.0",
+  "description": "Block risky GitHub Actions workflows, script injection, mutable tags, and token abuse in CI.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://ghalint.borean.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/borean-dev/ghalint.git"
+  },
+  "bin": {
+    "ghalint": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "bun test"
+  }
+}
